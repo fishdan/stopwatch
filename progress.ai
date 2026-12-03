@@ -102,3 +102,7 @@ Next Step: **Closed Testing Phase**
 - Promote v1.1.10 to a "Closed Testing" track in Play Console.
 - Recruit 20 testers via Google Group (self-service join).
 - Complete 14-day mandatory testing period.
+
+2026-12-03 Update – Machine check-in hook step:
+- Added the repo-local MACHINE CHECK-IN HOOK section to `start.ai` (after the `.repo_ai` bootstrap) and copied `scripts/check-checkin-hook.sh` and `scripts/check-checkin-hook.ps1` from `fishdan/fishdan-terraform` main.
+- Recorded the step in `speclit/machine-checkin-hook.ai`. No app, signing, workflow, or Play Store change.
